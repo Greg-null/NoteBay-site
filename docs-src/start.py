@@ -81,6 +81,9 @@ BEREICH = {
                     ("p", "Nach dem ersten Start liegt das NoteBay-Symbol in der Menüleiste. Ein "
                           "Klick öffnet ein Dropdown mit „Neue Notiz“, deinen zuletzt bearbeiteten "
                           "Notizen, „App öffnen“, den Einstellungen und der Hilfe."),
+                    ("img", "macos-einstellungen.png",
+                     "Die Einstellungen, Bereich Allgemein: globaler Hotkey, Start und Menüleiste, "
+                     + "Papierkorb-Aufbewahrung, iCloud-Status"),
                     ("p", "Wenn NoteBay bei der Anmeldung mitstarten soll, findest du den Schalter "
                           "unter Einstellungen, Allgemein, „Bei Anmeldung starten“."),
                     ("h", "Auf dem iPhone"),
@@ -99,6 +102,9 @@ BEREICH = {
                     ("p", "After the first launch the NoteBay icon sits in your menu bar. Clicking "
                           "it opens a dropdown with New note, your recently edited notes, Open "
                           "app, Settings and Help."),
+                    ("img", "macos-einstellungen.png",
+                     "The settings, General section: global shortcut, launch and menu bar, trash "
+                     + "retention, iCloud status"),
                     ("p", "If you want NoteBay to start with your Mac, the switch is under "
                           "Settings, General, Launch at login."),
                     ("h", "On the iPhone"),

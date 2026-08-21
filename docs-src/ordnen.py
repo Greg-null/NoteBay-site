@@ -155,6 +155,8 @@ BEREICH = {
             },
             "body": {
                 "de": [
+                    ("img", "macos-archiv.png",
+                     "Der Archiv-Bereich mit der Ordnerstruktur des Archivs in der Seitenleiste"),
                     ("p", "Rechtsklick auf eine Notiz, „Archivieren“. Sie verschwindet aus der "
                           "Ordnerliste und liegt unter „Archiv“ in der Seitenleiste. Ganze Ordner "
                           "lassen sich mitsamt Inhalt archivieren."),
@@ -166,6 +168,8 @@ BEREICH = {
                              "und den Papierkorb leeren schon."),
                 ],
                 "en": [
+                    ("img", "macos-archiv.png",
+                     "The archive view with the archived folder structure in the sidebar"),
                     ("p", "Right-click a note, Archive. It leaves the folder list and sits under "
                           "Archive in the sidebar. Whole folders can be archived with their "
                           "contents."),
@@ -187,6 +191,9 @@ BEREICH = {
             },
             "body": {
                 "de": [
+                    ("img", "macos-papierkorb.png",
+                     "Der Papierkorb mit dem Hinweis auf die Aufbewahrungsfrist und einer gelöschten "
+                     + "Notiz samt Restlaufzeit"),
                     ("p", "Standardmäßig 30 Tage. Die Frist stellst du unter Einstellungen, "
                           "Allgemein, „Papierkorb, Aufbewahrung“ ein. Danach löscht NoteBay "
                           "endgültig."),
@@ -198,6 +205,8 @@ BEREICH = {
                              "gibt dort keine Lösch-Werkzeuge."),
                 ],
                 "en": [
+                    ("img", "macos-papierkorb.png",
+                     "The trash with the retention notice and a deleted note showing its remaining days"),
                     ("p", "Thirty days by default. You set the period under Settings, General, "
                           "Trash, Retention. After that NoteBay deletes for good."),
                     ("h", "Restoring and deleting for good"),

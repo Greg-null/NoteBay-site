@@ -54,6 +54,8 @@ BEREICH = {
             "body": {
                 "de": [
                     ("h", "Kaufen"),
+                    ("img", "macos-kauf.png",
+                     "Das Kauf-Fenster über der Bibliothek, mit Preis und Kauf-wiederherstellen-Link"),
                     ("p", "Im Kauf-Fenster oder unter Einstellungen, Daten, Abschnitt „Kauf“. Die "
                           "Abwicklung läuft über den App Store; NoteBay sieht keine "
                           "Zahlungsdaten."),
@@ -70,6 +72,8 @@ BEREICH = {
                 ],
                 "en": [
                     ("h", "Buying"),
+                    ("img", "macos-kauf.png",
+                     "The purchase window above the library, with the price and the restore link"),
                     ("p", "From the purchase window, or under Settings, Data, section Purchase. "
                           "The App Store handles it; NoteBay never sees payment details."),
                     ("h", "On both devices"),
