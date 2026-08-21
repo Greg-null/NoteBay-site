@@ -117,7 +117,7 @@ Beispiele zeigen die `arguments` eines `tools/call`.
 | Code | Bedeutung | Richtiges Verhalten |
 |---|---|---|
 | `not_found` | ID existiert im freigegebenen Bereich nicht (nicht vorhanden **oder** geblockt — ununterscheidbar) | Nicht erneut versuchen, nicht spekulieren; ggf. Listing auffrischen |
-| `note_limit_reached` | Free-Limit erreicht (20 Notizen; `create_note`/`duplicate_note`) | Nutzer informieren, dass die Vollversion (einmalig 2,99 €) das Limit aufhebt; **kein** Retry |
+| `note_limit_reached` | Free-Limit erreicht (10 Notizen gesamt, inkl. Archiv und Papierkorb; `create_note`/`duplicate_note`) | Nutzer informieren, dass die Vollversion (einmalig 2,99 €) das Limit aufhebt; **kein** Retry |
 | `read_only_mode` | Schreib-Tool im Modus „Nur Lesen" | Nutzer bitten, in NoteBay unter Einstellungen → KI-Zugriff „Lesen + Schreiben" zu aktivieren |
 | `invalid_operation` | Fachlich unzulässig (z. B. Zyklus beim Verschieben) | Operation anders planen |
 | `invalid_params` | Parameter fehlen/falsch typisiert/keine UUID | Aufruf korrigieren |

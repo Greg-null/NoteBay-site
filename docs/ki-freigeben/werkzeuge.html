@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Die 16 Werkzeuge — NoteBay</title>
+<meta name="description" content="Was ein Assistent tun kann. Löschen ist nicht dabei, in keiner Form.">
+<link rel="alternate" hreflang="de" href="https://notebay.app/docs/ki-freigeben/werkzeuge.html">
+<link rel="alternate" hreflang="en" href="https://notebay.app/en/docs/ai-access/tools.html">
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="%230A66D0"/><path d="M18 46V18h6l16 20V18h6v28h-6L24 26v20z" fill="white"/></svg>'>
+<link rel="stylesheet" href="../../docs/docs.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap site-row">
+    <a class="brand" href="../../index.html" aria-label="NoteBay">
+      <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0A66D0"/><path d="M18 46V18h6l16 20V18h6v28h-6L24 26v20z" fill="white"/></svg>
+      NoteBay
+    </a>
+    <nav class="main" aria-label="Dokumentation">
+      <a href="../../index.html">Startseite</a>
+      <a href="../../docs/index.html">Dokumentation</a>
+    </nav>
+    <a class="lang" href="../../en/docs/ai-access/tools.html" hreflang="en" lang="en" aria-label="Switch to the English documentation">EN</a>
+  </div>
+</header>
+
+<div class="wrap docs-layout">
+  <aside class="docs-side">
+    <form class="docs-search" role="search" onsubmit="return false">
+      <input type="search" id="docs-q" data-index="../../docs/search-index.json" data-empty="Keine Treffer"
+             placeholder="Dokumentation durchsuchen …" aria-label="Dokumentation durchsuchen …" autocomplete="off">
+      <ul id="docs-results" class="docs-results" hidden></ul>
+    </form>
+<nav class="docs-nav" aria-label="Dokumentation">
+<a href="../index.html">Übersicht</a>
+<p class="docs-nav-title">Erste Schritte</p>
+<a href="../erste-schritte/was-notebay-ist.html">Was NoteBay ist</a>
+<a href="../erste-schritte/installieren.html">Installieren und einrichten</a>
+<p class="docs-nav-title">Schwebende Fenster</p>
+<a href="../schwebende-fenster/notiz-als-fenster.html">Eine Notiz als Fenster öffnen</a>
+<a href="../schwebende-fenster/position-groesse-deckkraft.html">Position, Größe, Deckkraft</a>
+<a href="../schwebende-fenster/tippen-ohne-fokusverlust.html">Tippen ohne Fokusverlust</a>
+<a href="../schwebende-fenster/mehrere-fenster.html">Mehrere Fenster gleichzeitig</a>
+<p class="docs-nav-title">Schnell erfassen</p>
+<a href="../schnell-erfassen/menueleiste-und-kuerzel.html">Menüleiste und Tastenkürzel</a>
+<a href="../schnell-erfassen/iphone-widget.html">Das iPhone-Widget</a>
+<p class="docs-nav-title">Schreiben</p>
+<a href="../schreiben/bloecke-und-slash-menue.html">Blöcke und das Slash-Menü</a>
+<a href="../schreiben/ueberschriften-listen-aufgaben.html">Überschriften, Listen, Aufgaben</a>
+<a href="../schreiben/tabellen.html">Tabellen</a>
+<a href="../schreiben/bilder.html">Bilder einfügen und skalieren</a>
+<a href="../schreiben/codebloecke.html">Codeblöcke</a>
+<a href="../schreiben/text-auszeichnen.html">Text auszeichnen</a>
+<p class="docs-nav-title">Ordnen</p>
+<a href="../ordnen/ordner.html">Ordner verschachteln</a>
+<a href="../ordnen/notizfarben.html">Notizfarben</a>
+<a href="../ordnen/favoriten.html">Favoriten</a>
+<a href="../ordnen/suchen.html">Suchen</a>
+<a href="../ordnen/archiv.html">Archiv</a>
+<a href="../ordnen/papierkorb.html">Papierkorb und 30 Tage</a>
+<p class="docs-nav-title">Synchronisieren</p>
+<a href="../synchronisieren/wie-der-sync-arbeitet.html">Wie der iCloud-Sync arbeitet</a>
+<a href="../synchronisieren/zwei-geraete.html">Zwei Geräte einrichten</a>
+<a href="../synchronisieren/wenn-nichts-ankommt.html">Wenn nichts ankommt</a>
+<p class="docs-nav-title">KI freigeben (MCP)</p>
+<a href="was-mcp-ist.html">Was MCP ist</a>
+<a href="ordner-freigeben.html">Einen Ordner freigeben</a>
+<a href="was-die-ki-sieht.html">Was der Assistent sieht und was nicht</a>
+<a href="einrichtung-claude.html">Einrichtung mit Claude</a>
+<a class="active" href="werkzeuge.html">Die 16 Werkzeuge</a>
+<p class="docs-nav-title">Vollversion</p>
+<a href="../vollversion/zehn-notizen-grenze.html">Die Grenze von 10 Notizen</a>
+<a href="../vollversion/kaufen-und-wiederherstellen.html">Kaufen und wiederherstellen</a>
+<p class="docs-nav-title">Referenz</p>
+<a href="../referenz/tastenkuerzel.html">Tastenkürzel</a>
+<a href="../referenz/export.html">Bibliothek exportieren</a>
+<a href="../referenz/kontakt.html">Kontakt</a>
+</nav>
+  </aside>
+
+  <main class="docs-main">
+<p class="docs-crumb">KI freigeben (MCP)</p>
+<h1>Die 16 Werkzeuge</h1>
+<p class="docs-lead">Was ein Assistent tun kann. Löschen ist nicht dabei, in keiner Form.</p>
+<div class="table-scroll"><table><thead><tr><th>Werkzeug</th><th>Zweck</th></tr></thead><tbody><tr><td>list_folders</td><td>Freigegebene Ordner und Unterordner listen</td></tr><tr><td>create_folder</td><td>Unterordner unter einem freigegebenen Ordner anlegen</td></tr><tr><td>rename_folder</td><td>Ordner umbenennen</td></tr><tr><td>move_folder</td><td>Ordner verschieben; Quelle und Ziel müssen freigegeben sein</td></tr><tr><td>archive_folder</td><td>Ordner samt Inhalt archivieren</td></tr><tr><td>unarchive_folder</td><td>Archivierung aufheben</td></tr><tr><td>list_notes</td><td>Notizen eines Ordners, ohne Papierkorb</td></tr><tr><td>read_note</td><td>Notiz als Markdown lesen</td></tr><tr><td>search_notes</td><td>Volltextsuche über die freigegebenen Notizen</td></tr><tr><td>create_note</td><td>Notiz in einem freigegebenen Ordner anlegen</td></tr><tr><td>update_note</td><td>Notizinhalt vollständig aus Markdown ersetzen</td></tr><tr><td>rename_note</td><td>Titel ändern</td></tr><tr><td>move_note</td><td>Notiz in einen anderen freigegebenen Ordner verschieben</td></tr><tr><td>duplicate_note</td><td>Notiz im selben Ordner duplizieren</td></tr><tr><td>archive_note</td><td>Notiz archivieren</td></tr><tr><td>unarchive_note</td><td>Archivierung aufheben</td></tr></tbody></table></div>
+<h2 id="fehlercodes">Fehlercodes</h2>
+<ul><li><code>not_found</code> — gibt es im freigegebenen Bereich nicht, oder ist gesperrt.</li><li><code>note_limit_reached</code> — die kostenlose Version ist bei 10 Notizen am Ende.</li><li><code>read_only_mode</code> — ein Schreib-Werkzeug in der Stufe „Nur Lesen“.</li><li><code>invalid_operation</code> — fachlich unzulässig, etwa ein Ordner in sich selbst.</li><li><code>invalid_params</code> — fehlende oder falsch getippte Parameter.</li></ul>
+<aside class="note"><code>update_note</code> ersetzt den GANZEN Notizinhalt. Ein Assistent, der nur einen Absatz ändern will, liest die Notiz zuerst und schickt sie vollständig zurück.</aside>
+<a class="docs-next" href="../vollversion/zehn-notizen-grenze.html"><span>Weiter</span>Die Grenze von 10 Notizen</a>
+  </main>
+</div>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div><strong style="color:var(--ink)">NoteBay</strong><br>© 2026 Gregory Reinke</div>
+    <div class="foot-links">
+      <a href="../../legal/impressum.html">Impressum</a>
+      <a href="../../legal/privacy.html">Datenschutz</a>
+      <a href="mailto:reinke.support@gmail.com">Support: reinke.support@gmail.com</a>
+    </div>
+  </div>
+</footer>
+<script src="../../docs/docs.js" defer></script>
+</body>
+</html>
