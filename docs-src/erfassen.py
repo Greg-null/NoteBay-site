@@ -72,8 +72,8 @@ BEREICH = {
                     ("p", "Er öffnet NoteBay mit einer neuen, leeren Notiz und dem Cursor im "
                           "Textfeld. Die Notiz landet in „Unsortiert“, bis du sie in einen Ordner "
                           "verschiebst."),
-                    ("note", "Schwebende Fenster gibt es nur auf dem Mac. Das ist keine Lücke, "
-                             "sondern iOS: dort gibt es keine freien Fenster über anderen Apps."),
+                    ("note", "Schwebende Fenster gibt es nur auf dem Mac. iOS erlaubt keine "
+                             "freien Fenster über anderen Apps."),
                 ],
                 "en": [
                     ("h", "Adding the widget"),
@@ -82,8 +82,8 @@ BEREICH = {
                     ("h", "What the tap does"),
                     ("p", "It opens NoteBay with a new, empty note and the cursor in the text "
                           "field. The note lands in Inbox until you move it into a folder."),
-                    ("note", "Floating windows are a Mac thing. That is not an omission but iOS: "
-                             "there are no free-floating windows over other apps there."),
+                    ("note", "Floating windows exist on the Mac only. iOS does not allow "
+                             "free-floating windows over other apps."),
                 ],
             },
         },

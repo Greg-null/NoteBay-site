@@ -158,10 +158,10 @@ BEREICH = {
             "title": {"de": "Was der Assistent sieht und was nicht",
                       "en": "What the assistant sees and what it does not"},
             "lead": {
-                "de": "Nur freigegebene Ordner. Alles andere ist nicht bloß verborgen, es ist "
-                      "nicht unterscheidbar von „gibt es nicht“.",
-                "en": "Only unlocked folders. Everything else is not merely hidden, it is "
-                      "indistinguishable from \"does not exist\".",
+                "de": "Nur freigegebene Ordner. Alles andere ist von „gibt es nicht“ nicht zu "
+                      "unterscheiden.",
+                "en": "Only unlocked folders. Everything else is indistinguishable from "
+                      "\"does not exist\".",
             },
             "body": {
                 "de": [
@@ -274,11 +274,11 @@ BEREICH = {
                     ("table", WERKZEUGE_KOPF["de"], WERKZEUGE["de"]),
                     ("h", "Fehlercodes"),
                     ("ul", [
-                        "`not_found` — gibt es im freigegebenen Bereich nicht, oder ist gesperrt.",
-                        "`note_limit_reached` — die kostenlose Version ist bei 10 Notizen am Ende.",
-                        "`read_only_mode` — ein Schreib-Werkzeug in der Stufe „Nur Lesen“.",
-                        "`invalid_operation` — fachlich unzulässig, etwa ein Ordner in sich selbst.",
-                        "`invalid_params` — fehlende oder falsch getippte Parameter.",
+                        "`not_found`: gibt es im freigegebenen Bereich nicht, oder ist gesperrt.",
+                        "`note_limit_reached`: die kostenlose Version ist bei 10 Notizen am Ende.",
+                        "`read_only_mode`: ein Schreib-Werkzeug in der Stufe „Nur Lesen“.",
+                        "`invalid_operation`: fachlich unzulässig, etwa ein Ordner in sich selbst.",
+                        "`invalid_params`: fehlende oder falsch getippte Parameter.",
                     ]),
                     ("note", "`update_note` ersetzt den GANZEN Notizinhalt. Ein Assistent, der nur "
                              "einen Absatz ändern will, liest die Notiz zuerst und schickt sie "
@@ -288,11 +288,11 @@ BEREICH = {
                     ("table", WERKZEUGE_KOPF["en"], WERKZEUGE["en"]),
                     ("h", "Error codes"),
                     ("ul", [
-                        "`not_found` — does not exist in the unlocked area, or is blocked.",
-                        "`note_limit_reached` — the free version stops at 10 notes.",
-                        "`read_only_mode` — a write tool while the level is Read only.",
-                        "`invalid_operation` — not allowed, such as moving a folder into itself.",
-                        "`invalid_params` — missing or wrongly typed parameters.",
+                        "`not_found`: does not exist in the unlocked area, or is blocked.",
+                        "`note_limit_reached`: the free version stops at 10 notes.",
+                        "`read_only_mode`: a write tool while the level is Read only.",
+                        "`invalid_operation`: not allowed, such as moving a folder into itself.",
+                        "`invalid_params`: missing or wrongly typed parameters.",
                     ]),
                     ("note", "`update_note` replaces the WHOLE note content. An assistant that "
                              "wants to change one paragraph reads the note first and sends it back "

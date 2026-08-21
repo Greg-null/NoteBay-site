@@ -112,7 +112,7 @@ BEREICH = {
             },
             "body": {
                 "de": [
-                    ("p", "Das ist der Punkt, an dem sich ein Notizfenster von einem normalen "
+                    ("p", "Hier unterscheidet sich ein Notizfenster von einem normalen "
                           "Fenster unterscheidet. Klickst du hinein und tippst, landet der Text in "
                           "der Notiz. Klickst du zurück in dein Dokument, steht der Cursor dort, wo "
                           "er war. Die App darunter verliert ihre Auswahl nicht, nur weil daneben "
@@ -130,7 +130,7 @@ BEREICH = {
                              "landet nicht im Notizfenster."),
                 ],
                 "en": [
-                    ("p", "This is where a note window differs from an ordinary one. Click into it "
+                    ("p", "A note window differs from an ordinary one right here. Click into it "
                           "and type, and the text lands in the note. Click back into your document "
                           "and the cursor is where you left it. The app underneath does not lose "
                           "its selection just because a note sits next to it."),

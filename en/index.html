@@ -194,6 +194,10 @@
     border-top: 1px solid var(--line);
     padding: 64px 0 72px; max-width: 560px;
   }
+  /* Eigene Klasse für den Warum-Abschnitt: .band ist ein INNERES Element (560 px, ohne
+     Zentrierung). Als äußere Section geklemmt sass der ganze Abschnitt links am Fensterrand
+     (Nutzer-Screenshot 21.08.2026). */
+  .why-sec { border-top: 1px solid var(--line); padding: 72px 0 80px; }
   .band p { margin-top: 16px; color: var(--ink-2); }
 
   /* MCP */
@@ -377,8 +381,8 @@
     <div class="wrap">
       <h2>AI access via MCP</h2>
       <p class="intro">NoteBay ships with a local MCP server. AI assistants like Claude use it
-      to read, create, and organize notes right in your library — but only in folders you've
-      shared with a right-click. Everything else stays invisible to the AI.</p>
+      to read, create, and organize notes right in your library, but only in folders
+      you've shared with a right-click. Everything else stays invisible to the AI.</p>
 
       <div class="mcp-grid">
         <div>
@@ -396,8 +400,8 @@
             response, not even in an error message.</li>
             <li>The server is reachable only on your Mac and requires a pairing token on
             every connection.</li>
-            <li>Before an AI changes anything, NoteBay saves the previous state as a snapshot —
-            restorable with one click for 30 days.</li>
+            <li>Before an AI changes anything, NoteBay saves the previous state as a snapshot.
+            It can be restored with one click for 30 days.</li>
             <li>Every operation goes into the audit log. There are no delete tools in the MCP.</li>
           </ul>
         </div>
@@ -431,7 +435,7 @@
     </div>
   </section>
 
-  <section class="band" id="why">
+  <section class="why-sec" id="why">
     <div class="wrap">
       <h2>Why NoteBay exists</h2>
       <p style="margin-top:16px;color:var(--ink-2);max-width:62ch">Sticky-note apps keep a note
@@ -451,18 +455,18 @@
       <h2>Frequently asked questions</h2>
       <div class="faq">
         <details>
-          <summary>Where do my notes live — and who can see them?</summary>
+          <summary>Where do my notes live, and who can see them?</summary>
           <div>Locally on your devices and, for sync, in your private iCloud
           (CloudKit private database). There's no NoteBay account, no tracking,
           and no company servers. The MCP server binds exclusively to
-          <code>127.0.0.1</code> — it can't be reached from the network, and every
+          <code>127.0.0.1</code>. It can't be reached from the network, and every
           connection without a pairing token is rejected.</div>
         </details>
         <details>
           <summary>Does NoteBay work offline?</summary>
           <div>Yes, completely. NoteBay is offline-first: your entire library lives
-          locally, and everything works without an internet connection — capturing,
-          editing, search, even AI access (it runs over localhost, after all). iCloud
+          locally, and everything works without an internet connection, including AI
+          access over localhost. iCloud
           sync catches up on changes as soon as you're back online.</div>
         </details>
         <details>
@@ -476,7 +480,7 @@
         </details>
         <details>
           <summary>Can an AI delete my notes or get at blocked content?</summary>
-          <div>No. Delete tools don't exist in the MCP — there's no trash access either.
+          <div>No. Delete tools don't exist in the MCP, and there is no trash access either.
           Blocked content never appears in any listing, search, or count; even a lookup
           by a known ID returns nothing but <code>not_found</code>. And before an AI
           changes anything, a snapshot is created automatically (kept for 30 days) that
@@ -484,7 +488,7 @@
         </details>
         <details>
           <summary>Which devices does NoteBay run on?</summary>
-          <div>On the Mac from macOS&nbsp;15 (Sequoia) — including the menu bar widget,
+          <div>On the Mac from macOS&nbsp;15 (Sequoia), with the menu bar widget,
           floating windows, and the MCP server. On the iPhone from iOS&nbsp;18, with a
           home-screen widget for quick capture. The MCP server is deliberately part of
           the Mac app: no running app, no access. An iPad version is planned for later.</div>
@@ -493,8 +497,7 @@
           <summary>Can I get my data back out?</summary>
           <div>Any time. NoteBay exports your entire library as a Markdown folder
           structure: folders become directories, notes become <code>.md</code> files,
-          attachments sit right next to them — with relative links.
-          No proprietary dead end.</div>
+          attachments sit next to them with relative links.</div>
         </details>
       </div>
     </div>

@@ -194,6 +194,10 @@
     border-top: 1px solid var(--line);
     padding: 64px 0 72px; max-width: 560px;
   }
+  /* Eigene Klasse für den Warum-Abschnitt: .band ist ein INNERES Element (560 px, ohne
+     Zentrierung). Als äußere Section geklemmt sass der ganze Abschnitt links am Fensterrand
+     (Nutzer-Screenshot 21.08.2026). */
+  .why-sec { border-top: 1px solid var(--line); padding: 72px 0 80px; }
   .band p { margin-top: 16px; color: var(--ink-2); }
 
   /* MCP */
@@ -368,7 +372,7 @@
         <h2>Auf dem iPhone dabei</h2>
         <p>Deine Notizen kommen über deine private iCloud aufs iPhone, ein eigenes Konto
         brauchst du dafür nicht. Unterwegs legst du neue Notizen direkt über das
-        Home-Screen-Widget an. Wiederfinden übernimmt die Volltextsuche.</p>
+        Home-Screen-Widget an. Die Volltextsuche findet sie wieder.</p>
       </div>
     </div>
   </section>
@@ -377,7 +381,7 @@
     <div class="wrap">
       <h2>KI-Zugriff über MCP</h2>
       <p class="intro">NoteBay bringt einen lokalen MCP-Server mit. KI-Assistenten wie Claude
-      lesen, erstellen und sortieren Notizen damit direkt in deiner Bibliothek — aber nur in
+      lesen, erstellen und sortieren Notizen direkt in deiner Bibliothek, aber nur in
       Ordnern, die du per Rechtsklick freigegeben hast. Alles andere bleibt für die KI unsichtbar.</p>
 
       <div class="mcp-grid">
@@ -396,8 +400,8 @@
             Antwort auf, nicht einmal in Fehlermeldungen.</li>
             <li>Der Server ist nur auf deinem Mac erreichbar und verlangt bei jeder Verbindung
             ein Pairing-Token.</li>
-            <li>Bevor eine KI etwas ändert, sichert NoteBay den alten Stand als Snapshot —
-            30 Tage lang mit einem Klick wiederherstellbar.</li>
+            <li>Bevor eine KI etwas ändert, sichert NoteBay den alten Stand als Snapshot.
+            Er lässt sich 30 Tage lang mit einem Klick wiederherstellen.</li>
             <li>Jede Operation steht im Audit-Log. Werkzeuge zum Löschen gibt es im MCP nicht.</li>
           </ul>
         </div>
@@ -431,7 +435,7 @@
     </div>
   </section>
 
-  <section class="band" id="warum">
+  <section class="why-sec" id="warum">
     <div class="wrap">
       <h2>Warum es NoteBay gibt</h2>
       <p style="margin-top:16px;color:var(--ink-2);max-width:62ch">Zettel-Apps halten eine Notiz
@@ -451,18 +455,18 @@
       <h2>Häufige Fragen</h2>
       <div class="faq">
         <details>
-          <summary>Wo liegen meine Notizen — und wer kann sie sehen?</summary>
+          <summary>Wo liegen meine Notizen, und wer kann sie sehen?</summary>
           <div>Lokal auf deinen Geräten und, für den Sync, in deiner privaten iCloud
           (CloudKit Private Database). Es gibt kein NoteBay-Konto, kein Tracking
           und keine eigenen Server. Der MCP-Server bindet ausschließlich an
-          <code>127.0.0.1</code> — er ist aus dem Netzwerk nicht erreichbar, und ohne
+          <code>127.0.0.1</code>. Aus dem Netzwerk ist er nicht erreichbar, und ohne
           Pairing-Token wird jede Verbindung abgewiesen.</div>
         </details>
         <details>
           <summary>Funktioniert NoteBay offline?</summary>
           <div>Ja, vollständig. NoteBay ist offline-first: Der komplette Datenbestand liegt
-          lokal, alles funktioniert ohne Internet — Erfassen, Bearbeiten, Suchen, sogar der
-          KI-Zugriff (der läuft ja über localhost). Der iCloud-Sync holt Änderungen
+          lokal, und alles funktioniert ohne Internet, auch der KI-Zugriff über
+          localhost. Der iCloud-Sync holt Änderungen
           nach, sobald wieder eine Verbindung besteht.</div>
         </details>
         <details>
@@ -476,7 +480,7 @@
         </details>
         <details>
           <summary>Kann eine KI meine Notizen löschen oder an geblockte Inhalte gelangen?</summary>
-          <div>Nein. Lösch-Werkzeuge existieren im MCP nicht — auch kein Papierkorb-Zugriff.
+          <div>Nein. Lösch-Werkzeuge gibt es im MCP nicht, auch keinen Papierkorb-Zugriff.
           Geblockte Inhalte tauchen in keinem Listing, keiner Suche und keinem Zähler auf;
           selbst der Zugriff per bekannter ID liefert nur <code>not_found</code>. Und bevor
           eine KI etwas ändert, entsteht automatisch ein Snapshot (30 Tage), den du mit einem
@@ -484,8 +488,8 @@
         </details>
         <details>
           <summary>Auf welchen Geräten läuft NoteBay?</summary>
-          <div>Auf dem Mac ab macOS&nbsp;15 (Sequoia) — inklusive Menüleisten-Widget,
-          schwebender Fenster und MCP-Server. Auf dem iPhone ab iOS&nbsp;18, mit
+          <div>Auf dem Mac ab macOS&nbsp;15 (Sequoia), mit Menüleisten-Widget,
+          schwebenden Fenstern und MCP-Server. Auf dem iPhone ab iOS&nbsp;18, mit
           Home-Screen-Widget für schnelles Erfassen. Der MCP-Server ist bewusst Teil der
           Mac-App: Ohne laufende App kein Zugriff. Eine iPad-Version ist für später geplant.</div>
         </details>
@@ -493,8 +497,7 @@
           <summary>Komme ich mit meinen Daten auch wieder raus?</summary>
           <div>Jederzeit. NoteBay exportiert die komplette Bibliothek als
           Markdown-Ordnerstruktur: Ordner werden Verzeichnisse, Notizen werden
-          <code>.md</code>-Dateien, Anhänge liegen daneben — mit relativen Verweisen.
-          Keine proprietäre Sackgasse.</div>
+          <code>.md</code>-Dateien, Anhänge liegen mit relativen Verweisen daneben.</div>
         </details>
       </div>
     </div>

@@ -235,9 +235,8 @@ BEREICH = {
             "slug": {"de": "text-auszeichnen", "en": "text-formatting"},
             "title": {"de": "Text auszeichnen", "en": "Formatting text"},
             "lead": {
-                "de": "Fett, kursiv, durchgestrichen und Inline-Code. Bewusst vier, nicht vierzig.",
-                "en": "Bold, italic, strikethrough and inline code. Four, deliberately, not "
-                      "forty.",
+                "de": "Fett, kursiv, durchgestrichen und Inline-Code.",
+                "en": "Bold, italic, strikethrough and inline code.",
             },
             "body": {
                 "de": [

@@ -8,7 +8,7 @@ BEREICH = {
             "slug": {"de": "wie-der-sync-arbeitet", "en": "how-sync-works"},
             "title": {"de": "Wie der iCloud-Sync arbeitet", "en": "How iCloud sync works"},
             "lead": {
-                "de": "Über deine private iCloud, ohne Konto bei uns und ohne Server bei uns.",
+                "de": "Über deine private iCloud, ohne Konto und ohne Server bei uns.",
                 "en": "Through your own private iCloud, with no account and no server at our end.",
             },
             "body": {
@@ -26,8 +26,7 @@ BEREICH = {
                           "derselben Notiz, gibt es keinen Konflikt. Beim selben Absatz gewinnt "
                           "die spätere Änderung."),
                     ("note", "Weil die Synchronisierung an iCloud hängt, gibt es NoteBay nicht für "
-                             "Windows, Android oder im Browser. Das ist eine bewusste "
-                             "Entscheidung, keine Lücke."),
+                             "Windows, Android oder im Browser."),
                 ],
                 "en": [
                     ("p", "NoteBay stores its data in the private database of your iCloud account. "
@@ -40,7 +39,7 @@ BEREICH = {
                           "two devices edit different paragraphs of the same note, there is no "
                           "conflict. On the same paragraph, the later edit wins."),
                     ("note", "Because syncing rests on iCloud, there is no NoteBay for Windows, "
-                             "Android or the browser. That is a deliberate decision, not a gap."),
+                             "Android or the browser."),
                 ],
             },
         },

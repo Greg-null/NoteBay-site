@@ -73,8 +73,8 @@ BEREICH = {
             "slug": {"de": "export", "en": "export"},
             "title": {"de": "Bibliothek exportieren", "en": "Exporting your library"},
             "lead": {
-                "de": "Die ganze Bibliothek als Markdown-Ordnerstruktur. Keine geschlossene Tür.",
-                "en": "The whole library as a folder tree of Markdown. No closed door.",
+                "de": "Die ganze Bibliothek als Markdown-Ordnerstruktur.",
+                "en": "The whole library as a folder tree of Markdown.",
             },
             "body": {
                 "de": [
@@ -118,13 +118,12 @@ BEREICH = {
             "slug": {"de": "kontakt", "en": "contact"},
             "title": {"de": "Kontakt", "en": "Contact"},
             "lead": {
-                "de": "Fehler, Wünsche, Fragen: eine Adresse, ein Mensch.",
-                "en": "Bugs, wishes, questions: one address, one person.",
+                "de": "Fehler, Wünsche und Fragen gehen an eine Adresse.",
+                "en": "Bugs, wishes and questions all go to one address.",
             },
             "body": {
                 "de": [
-                    ("p", "[reinke.support@gmail.com](mailto:reinke.support@gmail.com). NoteBay "
-                          "wird von Gregory Reinke als Privatperson entwickelt und vertrieben."),
+                    ("p", "[reinke.support@gmail.com](mailto:reinke.support@gmail.com)"),
                     ("h", "Was bei einem Fehler hilft"),
                     ("ul", [
                         "Was du getan hast, in der Reihenfolge, in der du es getan hast.",
@@ -138,8 +137,7 @@ BEREICH = {
                              "[Datenschutz](~/legal/privacy.html)."),
                 ],
                 "en": [
-                    ("p", "[reinke.support@gmail.com](mailto:reinke.support@gmail.com). NoteBay is "
-                          "developed and sold by Gregory Reinke as a private individual."),
+                    ("p", "[reinke.support@gmail.com](mailto:reinke.support@gmail.com)"),
                     ("h", "What helps with a bug report"),
                     ("ul", [
                         "What you did, in the order you did it.",
