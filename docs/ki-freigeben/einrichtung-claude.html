@@ -95,6 +95,7 @@
 <h1>Einrichtung mit Claude</h1>
 <p class="docs-lead">Token kopieren, Konfiguration einsetzen, Client neu starten.</p>
 <ol><li>In NoteBay unter Einstellungen, KI-Zugriff die Stufe „Nur Lesen“ oder „Lesen + Schreiben“ wählen.</li><li>Dort das Pairing-Token anzeigen und kopieren. Der Knopf „Konfiguration kopieren“ liefert das Snippet gleich mit eingesetztem Token.</li><li>Das Snippet in die MCP-Konfiguration deines Clients einsetzen.</li><li>Client neu starten. Danach mindestens einen Ordner freigeben.</li></ol>
+<figure><img class="shot" src="../../assets/de/macos-einstellungen-ki.png" alt="Einstellungen, Bereich KI-Zugriff: Stufe, Pairing-Token und Client-Einrichtung" loading="lazy"></figure>
 <pre><code>{
   &quot;mcpServers&quot;: {
     &quot;notebay&quot;: {
@@ -107,7 +108,7 @@
   }
 }</code></pre>
 <h2 id="wenn-die-verbindung-abgewiesen-wird">Wenn die Verbindung abgewiesen wird</h2>
-<ul><li>Läuft NoteBay? Ohne App kein Server.</li><li>Steht die Stufe auf „Aus“?</li><li>Passt das Token noch? Nach „Token erneuern“ muss der Client aktualisiert werden.</li><li>Ist der Port belegt? Er lässt sich in den Einstellungen ändern; dann muss die URL im Client mitwandern.</li></ul>
+<ul><li>Läuft NoteBay? Ohne App kein Server.</li><li>Steht die Stufe auf „Aus“?</li><li>Passt das Token noch? Nach „Token erneuern“ muss der Client aktualisiert werden.</li><li>Ist der Port belegt? Dann steht das unter Einstellungen, KI-Zugriff. Beende das Programm, das ihn benutzt, und starte NoteBay neu.</li></ul>
 <aside class="note">Für Agenten gibt es ein fertiges Skill-Paket mit allen Werkzeugen, Beispielaufrufen und den Markdown-Konventionen. Der Link steht auf der <a href="../../index.html#mcp">Startseite</a>.</aside>
 <a class="docs-next" href="werkzeuge.html"><span>Weiter</span>Die 16 Werkzeuge</a>
   </main>

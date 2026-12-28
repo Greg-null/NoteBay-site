@@ -94,7 +94,8 @@
 <p class="docs-crumb">AI access (MCP)</p>
 <h1>Setting up with Claude</h1>
 <p class="docs-lead">Copy the token, paste the configuration, restart the client.</p>
-<ol><li>In NoteBay, under Settings, AI access, pick Read only or Read and write.</li><li>Show and copy the pairing token there. The Copy configuration button hands you the snippet with the token already filled in.</li><li>Paste the snippet into your client's MCP configuration.</li><li>Restart the client. Then unlock at least one folder.</li></ol>
+<ol><li>In NoteBay, under Settings, AI access, pick Read Only or Read + Write.</li><li>Show and copy the pairing token there. The Copy configuration button hands you the snippet with the token already filled in.</li><li>Paste the snippet into your client's MCP configuration.</li><li>Restart the client. Then unlock at least one folder.</li></ol>
+<figure><img class="shot" src="../../../assets/en/macos-einstellungen-ki.png" alt="Settings, AI Access section: level, pairing token and client setup" loading="lazy"></figure>
 <pre><code>{
   &quot;mcpServers&quot;: {
     &quot;notebay&quot;: {
@@ -107,7 +108,7 @@
   }
 }</code></pre>
 <h2 id="if-the-connection-is-refused">If the connection is refused</h2>
-<ul><li>Is NoteBay running? No app, no server.</li><li>Is the level set to Off?</li><li>Is the token still current? After Regenerate token the client needs updating.</li><li>Is the port taken? You can change it in the settings, and then the URL in the client has to follow.</li></ul>
+<ul><li>Is NoteBay running? No app, no server.</li><li>Is the level set to Off?</li><li>Is the token still current? After Renew Token the client needs updating.</li><li>Is the port taken? Settings, AI Access says so. Quit the program that is using it and restart NoteBay.</li></ul>
 <aside class="note">For agents there is a ready-made skill package with every tool, example calls and the Markdown conventions. The link is on the <a href="../../../index.html#mcp">home page</a>.</aside>
 <a class="docs-next" href="tools.html"><span>Next</span>The 16 tools</a>
   </main>

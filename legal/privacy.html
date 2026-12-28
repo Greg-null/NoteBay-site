@@ -104,6 +104,19 @@
     Ausschalten kannst du ihn in den iCloud-Einstellungen deines Geräts; NoteBay arbeitet dann nur
     lokal weiter.</p>
 
+  <h2>Kamera (iPhone und iPad)</h2>
+  <p>NoteBay fragt erst nach der Kamera, wenn du in einer Notiz ein Foto aufnimmst oder ein Dokument
+    scannst. Das Bild wird in diese Notiz eingefügt. Es liegt <strong>auf deinem Gerät</strong> und, falls
+    iCloud-Sync aktiv ist, in deiner privaten iCloud; der Betreiber erhält es nicht. Text in Bildern
+    erkennt NoteBay <strong>direkt auf dem Gerät</strong>, damit du ihn über die Suche wiederfindest. Den
+    Kamerazugriff kannst du jederzeit in den Einstellungen deines Geräts entziehen.</p>
+
+  <h2>Face ID, Touch ID und Gerätecode (iPhone und iPad)</h2>
+  <p>Die App-Sperre ist freiwillig und ab Werk ausgeschaltet. Schaltest du sie ein, prüft
+    <strong>das System</strong> dich per Face ID, Touch ID oder Gerätecode. NoteBay erfährt nur, ob die
+    Prüfung gelungen ist. Gesichts- oder Fingerabdruckdaten und deinen Code erhält die App nicht, sie
+    speichert und überträgt davon nichts.</p>
+
   <h2>Lokaler MCP-Server (nur macOS)</h2>
   <p>NoteBay enthält auf dem Mac einen optionalen MCP-Server, über den ein KI-Client (z. B. ein
     Assistent) auf ausgewählte Notizen zugreifen kann. Dazu ist Folgendes wichtig:</p>
@@ -116,8 +129,8 @@
   <p>• <strong>Bearer-Token verpflichtend:</strong> Jede Verbindung ohne gültiges, in der App
     hinterlegtes Token wird abgewiesen. Das Token ist jederzeit widerrufbar und neu generierbar.<br>
     • <strong>Opt-in pro Ordner:</strong> Kein Ordner ist standardmäßig freigegeben. Der KI-Zugriff
-    ist ausschließlich für Ordner möglich, die du selbst ausdrücklich freischaltest; alles andere
-    ist für den MCP-Server nicht existent.<br>
+    ist ausschließlich für Ordner möglich, die du selbst freischaltest, und für Unterordner, die
+    danach darin angelegt werden; alles andere ist für den MCP-Server nicht existent.<br>
     • <strong>Lokales Audit-Log:</strong> Jeder MCP-Zugriff wird lokal auf deinem Mac protokolliert
     und ist in der App einsehbar.<br>
     • Läuft die App nicht, ist kein MCP-Zugriff möglich.</p>
@@ -162,13 +175,26 @@
     <strong>operator has no access</strong> to that data. Sync is optional. You can turn it
     off in your device's iCloud settings; NoteBay then keeps working locally only. Apple's handling of iCloud is governed by Apple's privacy policy.</p>
 
+  <h2>Camera (iPhone and iPad)</h2>
+  <p>NoteBay asks for the camera only when you take a photo or scan a document inside a note. The
+    picture is added to that note. It stays <strong>on your device</strong> and, if iCloud sync is active,
+    in your private iCloud; the operator does not receive it. NoteBay recognises text in pictures
+    <strong>directly on the device</strong> so that you can find it through search. You can withdraw camera
+    access at any time in your device's settings.</p>
+
+  <h2>Face ID, Touch ID and passcode (iPhone and iPad)</h2>
+  <p>App Lock is optional and off by default. If you turn it on, <strong>the system</strong> checks you
+    with Face ID, Touch ID or your passcode. NoteBay only learns whether the check succeeded. The app
+    does not receive face or fingerprint data or your passcode, and it stores and transmits none of
+    it.</p>
+
   <h2>Local MCP server (macOS only)</h2>
   <p>On the Mac, NoteBay includes an optional MCP server that lets an AI client access selected
     notes. <strong>This MCP server runs exclusively and locally on your Mac. It is not a cloud
     service</strong>; it listens only on <code>127.0.0.1</code> (localhost), and nothing is sent to
     the operator or any third party. Access requires a valid <strong>bearer token</strong> stored in
     the app (revocable at any time), is <strong>opt-in per folder</strong> (no folder is shared by
-    default), and every access is recorded in a <strong>local audit log</strong>. If the app is not
+    default; a subfolder created later inside a shared folder is shared as well), and every access is recorded in a <strong>local audit log</strong>. If the app is not
     running, no MCP access is possible.</p>
 
   <h2>Purchases</h2>
