@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NoteBay — Notizen, die über allem liegen</title>
-<meta name="description" content="NoteBay öffnet jede Notiz als schwebendes Fenster über deiner Arbeit. Mit Blöcken, Tabellen, Bildern und Farben, auf Mac und iPhone über iCloud, ohne Abo und ohne Werbung.">
+<meta name="description" content="NoteBay öffnet jede Notiz als schwebendes Fenster über deiner Arbeit. Mit Listen, Tabellen, Bildern und Farben, auf Mac, iPhone und iPad über iCloud, ohne Abo und ohne Werbung.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NoteBay">
 <meta property="og:url" content="https://notebay.app/">
@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://notebay.app/assets/de/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="628">
-<meta property="og:image:alt" content="Ein schwebendes NoteBay-Notizfenster über einem geöffneten Dokument">
+<meta property="og:image:alt" content="Drei schwebende NoteBay-Notizen über dem Fenster einer anderen App">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="de" href="https://notebay.app/">
 <link rel="alternate" hreflang="en" href="https://notebay.app/en/">
@@ -102,7 +102,8 @@
   @media (max-width: 620px) {
     header.site .wrap { padding: 0 16px; }
     .site-row { gap: 12px; }
-    nav.main { gap: 13px; font-size: 13.5px; }
+    nav.main { font-size: 14px; }
+    nav.main a[href^="#"] { display: none; }
     .lang { font-size: 12px; padding: 2px 7px; }
   }
 
@@ -118,7 +119,14 @@
     font-weight: 600; letter-spacing: -0.015em; color: var(--ink);
   }
   .hero .lede { margin-top: 16px; color: var(--ink-2); max-width: 30em; }
-  .hero .store { margin-top: 34px; font-size: 14px; color: var(--ink-3); }
+  .hero .store {
+    margin-top: 34px; font-size: 14px; color: var(--ink-3);
+    display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px;
+  }
+  .hero .store a {
+    padding: 11px 22px; border-radius: 999px; font-size: 16px; font-weight: 600;
+    background: var(--accent); color: var(--accent-ink);
+  }
   .hero-visual { position: relative; min-height: 480px; }
   .hero-visual .mac {
     /* 72 %, nicht 78: Das Mac-Bild zeigt seit dem 20.08. Ordner UND Notizenliste (vorher nur einen
@@ -174,25 +182,26 @@
     box-shadow: var(--shadow-soft); overflow: hidden;
     background: var(--bg-raise);
   }
-  /* Die Aufnahmen im Dunkelmodus sind selbst dunkel (gemessen: 38–55 von 255 mittlere
-     Helligkeit). Auf der dunklen Seite lasen sie sich als leerer, umrandeter Kasten. Ein
-     heller Passepartout und ein kräftigerer Rand setzen sie als Bild ab. */
-  @media (prefers-color-scheme: dark) {
-    .shot, .stage .shot-wide {
-      padding: 10px;
-      background: rgba(244, 244, 246, 0.07);
-      border-color: rgba(244, 244, 246, 0.28);
-    }
-  }
   .shot-phone { border-radius: 30px; width: min(300px, 80vw); }
   .shot-panel { width: min(440px, 90vw); }
   @media (max-width: 860px) {
     .feature { grid-template-columns: 1fr; gap: 36px; padding: 56px 0; }
     .feature:nth-of-type(even) .feature-visual { order: 0; }
   }
-  .band {
-    border-top: 1px solid var(--line);
-    padding: 64px 0 72px; max-width: 560px;
+  .band { border-top: 1px solid var(--line); padding: 64px 0 72px; }
+  .band h2, .band p { max-width: 560px; }
+  .band-shot { width: 100%; margin-top: 44px; }
+  .phones {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 260px));
+    justify-content: space-between; gap: 24px; max-width: 900px; margin-top: 44px;
+  }
+  .phones .shot { width: 100%; }
+  @media (max-width: 620px) {
+    .phones {
+      grid-template-columns: repeat(3, 62vw); justify-content: start; gap: 16px;
+      overflow-x: auto; scroll-snap-type: x proximity; margin: 32px -28px 0; padding: 0 28px 20px;
+    }
+    .phones .shot { scroll-snap-align: center; }
   }
   /* Eigene Klasse für den Warum-Abschnitt: .band ist ein INNERES Element (560 px, ohne
      Zentrierung). Als äußere Section geklemmt sass der ganze Abschnitt links am Fensterrand
@@ -297,14 +306,14 @@
         <p class="tagline">Notizen, die über allem liegen.</p>
         <p class="lede">Manche Notizen willst du beim Arbeiten lesen, nicht anstelle der Arbeit.
         NoteBay öffnet jede als eigenes kleines Fenster über der App, in der du gerade bist. Mit
-        Blöcken, Tabellen, Bildern und Farben, auf Mac und iPhone.</p>
-        <p class="store">Kein Abo, keine Werbung.</p>
+        Blöcken, Tabellen, Bildern und Farben, auf Mac, iPhone und iPad.</p>
+        <p class="store"><a href="https://apps.apple.com/app/id6802989722">Im App Store laden</a> <span>Kein Abo, keine Werbung.</span></p>
       </div>
       <div class="hero-visual">
-        <img class="mac" src="assets/de/macos-library.png" width="1015" height="1200"
-             alt="NoteBay auf dem Mac: links die Ordner, rechts die Notizen des Ordners Projekte, jede mit einer farbigen Markierung">
-        <img class="phone" src="assets/de/ios-notes.png" width="1320" height="2868"
-             alt="NoteBay auf dem iPhone mit den Notizen desselben Ordners, jede mit einer farbigen Markierung">
+        <img class="mac" src="assets/de/macos-library.png" width="1016" height="1200"
+             alt="NoteBay auf dem Mac: links Ordner und Tags, daneben die Notizen als farbige Karten">
+        <img class="phone" src="assets/de/ios-notes.png" width="780" height="1695"
+             alt="NoteBay auf dem iPhone mit denselben Notizen als farbige Karten">
       </div>
     </div>
   </section>
@@ -312,13 +321,15 @@
   <section class="stage" id="funktionen">
     <div class="wrap">
       <div class="shot-wide">
-        <img src="assets/de/macos-floating-note.png" width="2360" height="1040"
-             alt="Ein schwebendes NoteBay-Notizfenster mit der Notiz Go-Live API-Migration liegt über einem geöffneten TextEdit-Dokument">
+        <img src="assets/de/macos-floating-note.png" width="2160" height="1190"
+             alt="Drei schwebende NoteBay-Notizen, ein Wocheneinkauf, ein Wochenende am See und Geschenkideen, liegen über dem Fenster einer anderen App">
       </div>
       <div class="stage-copy">
         <h2>Die Notiz schwebt über allem</h2>
         <p style="margin-top:16px;color:var(--ink-2)">Öffne jede Notiz als eigenes kleines Fenster.
-        Es bleibt über der App sichtbar, in der du gerade arbeitest, und stiehlt ihr beim Tippen nicht den Fokus.</p>
+        Es bleibt über der App sichtbar, in der du gerade arbeitest, und stiehlt ihr beim Tippen nicht den Fokus.
+        Ein Doppelklick auf die Kopfleiste klappt es bis auf den Titel ein, beim Verschieben rastet es an
+        Bildschirmrändern und an anderen Notizen ein, und auf Wunsch wird es durchscheinend.</p>
       </div>
     </div>
   </section>
@@ -333,8 +344,8 @@
           über deiner aktuellen Arbeit. Zwei Sätze getippt, Fenster zu, weiter.</p>
         </div>
         <div class="feature-visual">
-          <img class="shot shot-panel" src="assets/de/macos-quick-note.png" width="800" height="680"
-               alt="Eine kurze, orange gefärbte NoteBay-Notiz als eigenes kleines Fenster">
+          <img class="shot shot-panel" src="assets/de/macos-quick-note.png" width="800" height="460"
+             alt="Eine kurze, gelbe NoteBay-Notiz zum Elternabend als eigenes kleines Fenster">
         </div>
       </div>
 
@@ -344,24 +355,25 @@
           <p>Ein <code>/</code> am Zeilenanfang öffnet das Blockmenü: Überschrift, Aufzählung,
           Checkliste, Zitat, Code, Trennlinie, Bild, Tabelle. Wer die Kürzel kennt, tippt sie
           direkt. <code>- </code> wird zur Aufzählung, <code>[] </code> zur Checkliste,
-          <code>```</code> zum Codeblock. Fett, kursiv, durchgestrichen und Inline-Code liegen
-          auf den gewohnten Tasten.</p>
+          <code>```</code> zum Codeblock. Fett, kursiv, unterstrichen, Textmarker und durchgestrichen
+          liegen auf Tastenkürzeln.</p>
         </div>
         <div class="feature-visual">
-          <img class="shot shot-panel" src="assets/de/macos-editor.png" width="1100" height="688"
-               alt="Der NoteBay-Editor mit Überschriften, einer Checkliste und einem eingefügten Bild">
+          <img class="shot shot-panel" src="assets/de/macos-editor.png" width="1344" height="1200"
+             alt="Der NoteBay-Editor mit Titel, Bild, markiertem Text und einer Checkliste">
         </div>
       </div>
 
       <div class="feature">
         <div>
-          <h2>Farben und Ordner</h2>
-          <p>Gib Notizen eine Farbe und verschachtele Ordner, wie du willst.
-          Am Ordnersymbol erkennst du, was deine KI sehen darf.</p>
+          <h2>Farben, Ordner und Tags</h2>
+          <p>Gib Notizen eine Farbe, verschachtele Ordner, wie du willst, und schreib <code>#urlaub</code>
+          in eine Notiz, um sie über das Tag wiederzufinden. Wichtiges pinnst du oben an. Am Mac
+          erkennst du am Ordnersymbol, was deine KI sehen darf.</p>
         </div>
         <div class="feature-visual">
-          <img class="shot shot-phone" src="assets/de/ios-folders.png" width="1320" height="2868"
-               alt="Ordnerliste auf dem iPhone; am Symbol des Ordners ist zu sehen, ob die KI ihn lesen darf">
+          <img class="shot shot-panel" src="assets/de/ipad-ordner-tags.webp" width="1352" height="1056"
+             alt="NoteBay auf dem iPad: Ordner und Tags in der Seitenleiste, daneben zwei angepinnte Karten in Grün und Blau">
         </div>
       </div>
 
@@ -369,10 +381,39 @@
 
     <div class="wrap">
       <div class="band">
-        <h2>Auf dem iPhone dabei</h2>
-        <p>Deine Notizen kommen über deine private iCloud aufs iPhone, ein eigenes Konto
-        brauchst du dafür nicht. Unterwegs legst du neue Notizen direkt über das
-        Home-Screen-Widget an. Die Volltextsuche findet sie wieder.</p>
+        <h2>Auf dem iPhone</h2>
+        <p>Die Startseite zeigt deine Notizen als farbige Karten mit Bild, Häkchen und dem Stand
+        deiner Listen. Angepinntes steht oben.</p>
+        <p>Eine Liste legst du als Live-Notiz auf den Sperrbildschirm und in die Dynamic Island und
+        hakst sie dort ab. Im Abhak-Modus bekommst du große Zeilen, und der Bildschirm bleibt an.
+        Stehen Preise dabei, zählt NoteBay sie zusammen.</p>
+        <p>Dazu kommen acht Vorlagen, Dokumentscan und Skizze, die Suche nach Text in Bildern,
+        Widgets für Home- und Sperrbildschirm, Teilen aus anderen Apps, Erinnerungen zu jeder Notiz
+        und auf Wunsch eine App-Sperre mit Face ID, Touch ID oder Code.</p>
+        <div class="phones">
+          <img class="shot shot-phone" src="assets/de/ios-live.webp" width="780" height="1695" loading="lazy"
+               alt="Der Sperrbildschirm mit der Live-Notiz Wocheneinkauf, vier offene Punkte zum Abhaken">
+          <img class="shot shot-phone" src="assets/de/ios-abhaken.webp" width="780" height="1695" loading="lazy"
+               alt="Der Abhak-Modus mit großen Zeilen, drei offenen Punkten und der Summe 122 €">
+          <img class="shot shot-phone" src="assets/de/ios-widgets.webp" width="780" height="1695" loading="lazy"
+               alt="Der Home-Bildschirm mit einem großen NoteBay-Widget aus vier Notizen">
+        </div>
+      </div>
+      <div class="band">
+        <h2>Auf dem iPad</h2>
+        <p>Links die Seitenleiste mit Ordnern und Tags, daneben deine Karten und die Notiz. Jede
+        Notiz kannst du auch in einem eigenen Fenster öffnen und neben eine andere App legen.</p>
+        <img class="shot band-shot" src="assets/de/ipad-fenster.webp" width="2160" height="1620" loading="lazy"
+             alt="NoteBay auf dem iPad: Ein Rezept liegt in einem eigenen Fenster über der Notizübersicht">
+      </div>
+      <div class="band">
+        <h2>Neu am Mac in 2.0</h2>
+        <p>Die Notizliste zeigt farbige Karten, Angepinntes steht oben. Neu sind außerdem die acht
+        Vorlagen, Erinnerungen, Tags, Textmarker und Unterstreichen, die Summe über Preise in Listen
+        und Tabellen, der Import von Text- und Markdown-Dateien, PDF und Drucken sowie Kurzbefehle
+        und Siri.</p>
+        <img class="shot band-shot" src="assets/de/macos-notizen.webp" width="2160" height="1391" loading="lazy"
+             alt="Das Hauptfenster von NoteBay am Mac mit farbigen Karten und einer Einkaufsliste aus der Vorlage">
       </div>
     </div>
   </section>
@@ -444,9 +485,9 @@
       Bildschirm, den du aufrufst, statt ein Fenster, das liegen bleibt.</p>
       <p style="margin-top:12px;color:var(--ink-2);max-width:62ch">NoteBay sitzt dazwischen. Eine
       echte Bibliothek mit verschachtelten Ordnern, Volltextsuche, Blöcken, Tabellen, Bildern und
-      Farben, und jede Notiz davon wird auf Wunsch zu einem schwebenden Fenster. Auf dem Mac und
-      auf dem iPhone, über deine eigene iCloud. Ohne Abo und ohne Werbung: bis zu 10 Notizen
-      kostenlos, danach einmal freischalten, gültig für beide Geräte.</p>
+      Farben, und auf dem Mac wird jede Notiz davon auf Wunsch zu einem schwebenden Fenster. Auf dem
+      iPhone liegt deine Liste auf dem Sperrbildschirm. Alles gleicht sich über deine eigene iCloud ab. Ohne Abo und ohne Werbung: bis zu 10 Notizen
+      kostenlos, danach einmal freischalten, gültig auf allen deinen Geräten.</p>
     </div>
   </section>
 
@@ -488,10 +529,10 @@
         </details>
         <details>
           <summary>Auf welchen Geräten läuft NoteBay?</summary>
-          <div>Auf dem Mac ab macOS&nbsp;15 (Sequoia), mit Menüleisten-Widget,
-          schwebenden Fenstern und MCP-Server. Auf dem iPhone ab iOS&nbsp;18, mit
-          Home-Screen-Widget für schnelles Erfassen. Der MCP-Server ist bewusst Teil der
-          Mac-App: Ohne laufende App kein Zugriff. Eine iPad-Version ist für später geplant.</div>
+          <div>Auf dem Mac ab macOS&nbsp;15 (Sequoia), mit Menüleisten-Symbol,
+          schwebenden Fenstern und MCP-Server. Auf dem iPhone ab iOS&nbsp;18 und auf dem iPad ab
+          iPadOS&nbsp;18, mit Widgets, Teilen aus anderen Apps und App-Sperre. Der MCP-Server ist
+          bewusst Teil der Mac-App: Ohne laufende App kein Zugriff.</div>
         </details>
         <details>
           <summary>Komme ich mit meinen Daten auch wieder raus?</summary>

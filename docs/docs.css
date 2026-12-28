@@ -92,10 +92,6 @@ figure { margin-top: 22px; }
 .shot { border-radius: 12px; border: 1px solid var(--shot-edge);
   box-shadow: var(--shadow-soft); overflow: hidden; background: var(--bg-raise); }
 .shot-phone { border-radius: 26px; width: min(300px, 78vw); }
-@media (prefers-color-scheme: dark) {
-  .shot { padding: 8px; background: rgba(244,244,246,0.07);
-          border-color: rgba(244,244,246,0.28); }
-}
 .table-scroll { margin-top: 18px; overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; font-size: 15px; }
 th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line);
@@ -121,9 +117,16 @@ footer.site { border-top: 1px solid var(--line); padding: 34px 0 52px; font-size
 .foot-grid { display: flex; flex-wrap: wrap; gap: 18px 48px; justify-content: space-between; }
 .foot-links { display: flex; flex-wrap: wrap; gap: 10px 26px; }
 
+@media (max-width: 620px) {
+  .site-row { gap: 12px; }
+  nav.main a:first-child { display: none; }
+}
 @media (max-width: 900px) {
-  .docs-layout { grid-template-columns: 1fr; padding-top: 28px; }
-  .docs-side { position: static; max-height: none; overflow: visible; }
-  .docs-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+  .docs-layout { grid-template-columns: minmax(0, 1fr); padding-top: 28px; }
+  .docs-side { display: contents; }
+  .docs-search { margin-bottom: 0; }
+  .docs-main { order: 1; }
+  .docs-nav { order: 2; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    border-top: 1px solid var(--line); padding-top: 22px; }
   .docs-nav-title { grid-column: 1 / -1; }
 }

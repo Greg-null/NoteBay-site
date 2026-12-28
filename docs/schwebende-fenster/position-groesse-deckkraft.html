@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Position, Größe, Deckkraft — NoteBay</title>
-<meta name="description" content="Jedes Fenster merkt sich, wo es stand und wie groß es war. Die Deckkraft stellst du für alle schwebenden Fenster gemeinsam ein.">
+<meta name="description" content="Jedes Fenster merkt sich, wo es stand und wie groß es war. Die Deckkraft stellst du für alle gemeinsam oder je Notiz ein.">
 <link rel="alternate" hreflang="de" href="https://notebay.app/docs/schwebende-fenster/position-groesse-deckkraft.html">
 <link rel="alternate" hreflang="en" href="https://notebay.app/en/docs/floating-windows/position-size-opacity.html">
 <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="%230A66D0"/><path d="M18 46V18h6l16 20V18h6v28h-6L24 26v20z" fill="white"/></svg>'>
@@ -45,7 +45,15 @@
 <a href="mehrere-fenster.html">Mehrere Fenster gleichzeitig</a>
 <p class="docs-nav-title">Schnell erfassen</p>
 <a href="../schnell-erfassen/menueleiste-und-kuerzel.html">Menüleiste und Tastenkürzel</a>
-<a href="../schnell-erfassen/iphone-widget.html">Das iPhone-Widget</a>
+<a href="../schnell-erfassen/iphone-widget.html">Widgets und Kontrollzentrum</a>
+<a href="../schnell-erfassen/vorlagen.html">Vorlagen</a>
+<a href="../schnell-erfassen/teilen-und-kurzbefehle.html">Teilen, Kurzbefehle und Siri</a>
+<p class="docs-nav-title">iPhone und iPad</p>
+<a href="../iphone-und-ipad/startseite.html">Die Startseite</a>
+<a href="../iphone-und-ipad/live-notiz.html">Liste auf dem Sperrbildschirm</a>
+<a href="../iphone-und-ipad/abhak-modus.html">Abhak-Modus</a>
+<a href="../iphone-und-ipad/ipad.html">NoteBay auf dem iPad</a>
+<a href="../iphone-und-ipad/app-sperre.html">App-Sperre</a>
 <p class="docs-nav-title">Schreiben</p>
 <a href="../schreiben/bloecke-und-slash-menue.html">Blöcke und das Slash-Menü</a>
 <a href="../schreiben/ueberschriften-listen-aufgaben.html">Überschriften, Listen, Aufgaben</a>
@@ -60,9 +68,11 @@
 <a href="../ordnen/suchen.html">Suchen</a>
 <a href="../ordnen/archiv.html">Archiv</a>
 <a href="../ordnen/papierkorb.html">Papierkorb und 30 Tage</a>
+<a href="../ordnen/anpinnen-und-erinnerungen.html">Anpinnen und Erinnerungen</a>
+<a href="../ordnen/tags.html">Tags</a>
 <p class="docs-nav-title">Synchronisieren</p>
 <a href="../synchronisieren/wie-der-sync-arbeitet.html">Wie der iCloud-Sync arbeitet</a>
-<a href="../synchronisieren/zwei-geraete.html">Zwei Geräte einrichten</a>
+<a href="../synchronisieren/zwei-geraete.html">Mehrere Geräte einrichten</a>
 <a href="../synchronisieren/wenn-nichts-ankommt.html">Wenn nichts ankommt</a>
 <p class="docs-nav-title">KI freigeben (MCP)</p>
 <a href="../ki-freigeben/was-mcp-ist.html">Was MCP ist</a>
@@ -83,14 +93,16 @@
   <main class="docs-main">
 <p class="docs-crumb">Schwebende Fenster</p>
 <h1>Position, Größe, Deckkraft</h1>
-<p class="docs-lead">Jedes Fenster merkt sich, wo es stand und wie groß es war. Die Deckkraft stellst du für alle schwebenden Fenster gemeinsam ein.</p>
+<p class="docs-lead">Jedes Fenster merkt sich, wo es stand und wie groß es war. Die Deckkraft stellst du für alle gemeinsam oder je Notiz ein.</p>
 <h2 id="verschieben-und-in-gr-e-ndern">Verschieben und in Größe ändern</h2>
-<p>Wie bei jedem Fenster: an der Kopfleiste ziehen, an den Kanten vergrößern. Beim nächsten Öffnen derselben Notiz steht das Fenster wieder da, wo du es zuletzt hattest.</p>
+<p>Wie bei jedem Fenster: an der Kopfleiste ziehen, an den Kanten vergrößern. Beim nächsten Öffnen derselben Notiz steht das Fenster wieder da, wo du es zuletzt hattest. Beim Verschieben rasten Fenster an Bildschirmrändern und aneinander ein; mit gedrückter Befehlstaste nicht.</p>
 <h2 id="deckkraft">Deckkraft</h2>
-<p>Im Menü mit den drei Punkten liegt „Transparenz“, Tastenkürzel <code>⌥⌘T</code>. Der Regler geht von 55 bis 100 Prozent und gilt für alle schwebenden Fenster. Das Hauptfenster bleibt immer deckend.</p>
+<p>Den Wert für alle schwebenden Fenster stellst du unter Einstellungen, Schweben ein, von 55 bis 100 Prozent. Für eine einzelne Notiz wählst du im Menü mit den drei Punkten „Deckkraft“, mit festen Stufen oder „Anpassen …“ (<code>⌥⌘T</code>). Unter dem Mauszeiger ist eine Notiz immer voll deckend, und das Hauptfenster bleibt es ohnehin.</p>
 <aside class="note">Ist in den macOS-Bedienungshilfen „Transparenz reduzieren“ aktiv, zeichnet NoteBay die Fenster deckend. Das ist Absicht: die System-Einstellung hat Vorrang.</aside>
 <h2 id="immer-im-vordergrund">Immer im Vordergrund</h2>
-<p>Standardmäßig liegt ein schwebendes Fenster über der App, in der du arbeitest. Wenn es auch über allem anderen bleiben soll, schaltest du im Menü „Immer im Vordergrund“ ein.</p>
+<p>Standardmäßig liegt ein schwebendes Fenster über der App, in der du arbeitest. Wenn es auch über allem anderen bleiben soll, schaltest du im Menü „Immer im Vordergrund“ ein (<code>⌥⌘F</code>).</p>
+<h2 id="schreibtische-und-neustart">Schreibtische und Neustart</h2>
+<p>Unter Einstellungen, Schweben legst du fest, ob schwebende Notizen auf allen Schreibtischen erscheinen und nach dem Start wieder aufgehen.</p>
 <a class="docs-next" href="tippen-ohne-fokusverlust.html"><span>Weiter</span>Tippen ohne Fokusverlust</a>
   </main>
 </div>
